@@ -186,7 +186,7 @@ function App() {
             <p>Tell us where you’re headed and whether you need 5 or 7 seats.</p>
           </div>
           <div className="contact-card">
-            <span className="demo-label">DEMO CONTACT — REPLACE BEFORE PUBLISHING</span>
+            <span className="demo-label">Contact Us Anytime</span>
             <a className="contact-row" href="tel:+919416145759">
               <span className="contact-icon" aria-hidden="true">↗</span>
               <span><small>CALL</small><strong>+91 94161 45759</strong></span>
